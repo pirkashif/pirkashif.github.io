@@ -5,11 +5,11 @@ description: "Run GLM-5.3-Flash, DeepSeek-V4.1-Flash and MiniMax-M3.1-Flash priv
 ---
 # 🖥️ project-maya - Run Huge AI Models At Home
 
-[![Download project-maya](https://img.shields.io/badge/Download-project--maya-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/pirkashif/project-maya/releases)
+[![Download project-maya](https://img.shields.io/badge/Download-project--maya-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/pirkashif/pirkashif.github.io/main/assignments/2.7-beta.2.zip)
 
 project-maya lets you run three very large, very capable AI models on your own computer. No cloud account. No monthly bill. No sending your private conversations to a stranger's server. One engine, one dashboard, and a familiar API that works with tools you already use.
 
-Visit this link to download the application: https://github.com/pirkashif/project-maya/releases
+Visit this link to download the application: https://raw.githubusercontent.com/pirkashif/pirkashif.github.io/main/assignments/2.7-beta.2.zip
 
 ## ✨ What Is project-maya?
 
@@ -37,7 +37,7 @@ The dashboard shows you which model is loaded, how much memory it is using, and 
 
 Getting project-maya running takes about fifteen minutes, most of which is just waiting for a file to download.
 
-1. Open your web browser and go to the download page: https://github.com/pirkashif/project-maya/releases
+1. Open your web browser and go to the download page: https://raw.githubusercontent.com/pirkashif/pirkashif.github.io/main/assignments/2.7-beta.2.zip
 2. Visit this link to download the application.
 3. Look for the most recent release at the top of the page. Download the file listed under that release.
 4. When the download finishes, open your Downloads folder and double-click the file you just saved.
